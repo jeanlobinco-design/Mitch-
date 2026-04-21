@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday Mitch 💖</title>
+<style>
+    body {
+        margin: 0;
+        font-family: 'Segoe UI', sans-serif;
+        background: linear-gradient(135deg, #ffe066, #ff99cc);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+    }
+
+    .container {
+        background: white;
+        padding: 30px;
+        border-radius: 20px;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        text-align: center;
+        width: 320px;
+    }
+
+    h1 {
+        color: #ff66a3;
+    }
+
+    input {
+        padding: 10px;
+        border-radius: 10px;
+        border: 1px solid #ccc;
+        width: 80%;
+        margin-top: 10px;
+    }
+
+    button {
+        margin-top: 10px;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 10px;
+        background: #ff66a3;
+        color: white;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background: #ff3385;
+    }
+
+    .letter {
+        display: none;
+        text-align: left;
+        margin-top: 20px;
+        color: #444;
+        line-height: 1.6;
+    }
+
+    .heart {
+        font-size: 30px;
+        animation: float 2s infinite;
+    }
+
+    iframe {
+        margin-top: 15px;
+        border-radius: 12px;
+    }
+
+    @keyframes float {
+        0% { transform: translateY(0); }
+        50% { transform: translateY(-5px); }
+        100% { transform: translateY(0); }
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>💖 Secret Letter 💖</h1>
+    <p>Enter the password:</p>
+    <input type="password" id="password" placeholder="Enter password">
+    <br>
+    <button onclick="checkPassword()">Open</button>
+
+    <div class="letter" id="letter">
+        <h2>🎂 Happy Birthday Mitch 🎂</h2>
+
+        <!-- 🎶 Music -->
+        <iframe id="music" width="100%" height="80"
+        src=""
+        frameborder="0"
+        allow="autoplay">
+        </iframe>
+
+        <p>
+        Hii Mitch!! Happy birthday po!! 💛<br><br>
+
+        Our friendship really means a lot to me kasi alam mo sa lahat ng mga naging kaibigan ko ikaw at ikaw ang taong tinanggap ako kung sino ako. 💖<br><br>
+
+        At alam mo ba natutuwa nga ako na kahit ang i-message ko ay walang sense you still talk to me and I really love that!! 🫶🏻<br><br>
+
+        I love youu so much!! Even if you don't have achievements and you have achievements im proud of youu!! 🫶🏻<br><br>
+
+        Happy birthday I hope this day will be memorable and enjoyable 🎂🫶🏻
+        </p>
+
+        <div class="heart">💖💛💖</div>
+    </div>
+</div>
+
+<script>
+function checkPassword() {
+    var pass = document.getElementById("password").value;
+    if(pass === "04222009") {
+        document.getElementById("letter").style.display = "block";
+
+        // 🎶 Load music after password
+        document.getElementById("music").src =
+        "https://www.youtube.com/embed/VMAPTo7RVCo?autoplay=1";
+    } else {
+        alert("Wrong password 😢");
+    }
+}
+</script>
+
+</body>
+</html>
